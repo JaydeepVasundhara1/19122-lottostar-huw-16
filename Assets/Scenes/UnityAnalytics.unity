@@ -153,9 +153,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   analyticsURL: https://bestgamesandoffers.online/NMPVbq
-  mainSceneName: Main
-  uid: 1755820800
-  orientation: Portrait
+  mainSceneName: Guide APP
+  uid: 1758326400
+  orientation: Potrait
   external: 0
 --- !u!4 &112012106
 Transform:

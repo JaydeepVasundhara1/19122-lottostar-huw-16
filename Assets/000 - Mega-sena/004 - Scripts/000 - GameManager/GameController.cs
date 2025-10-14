@@ -112,7 +112,7 @@ public class GameController : MonoBehaviour
 
     private void Start()
     {
-        //Screen.orientation = ScreenOrientation.LandscapeRight;
+        Screen.orientation = ScreenOrientation.LandscapeRight;
         StartCoroutine(SetItemNumbers());
 
         OnChangeGameState += GameStateChange;
